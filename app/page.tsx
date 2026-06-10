@@ -200,6 +200,20 @@ export default function Home() {
                   <a href="mailto:hello@nainitalretreat.com" className="hover:text-gold transition-colors">hello@nainitalretreat.com</a>
                 </div>
               </div>
+
+              {/* Google Map Embed */}
+              <div className="w-full h-64 mt-10 rounded-xl overflow-hidden shadow-lg border border-forest/10">
+                <iframe 
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d111244.75704901594!2d79.38721650392906!3d29.382442436153676!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39a0a1bc28fd9d61%3A0x7cae7ba916987db3!2sNainital%2C%20Uttarakhand!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                  width="100%" 
+                  height="100%" 
+                  style={{ border: 0 }} 
+                  allowFullScreen 
+                  loading="lazy" 
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="Google Map of Nainital"
+                ></iframe>
+              </div>
             </div>
             <div className="flex-1 flex flex-col justify-center gap-6">
               <a href="https://wa.me/919876543210" target="_blank" rel="noreferrer" className="w-full bg-[#25D366] hover:bg-[#1ebd5b] text-white font-bold py-4 px-6 rounded-xl flex items-center justify-center gap-3 transition-colors duration-300 shadow-lg shadow-green-500/30">
