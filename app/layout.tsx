@@ -12,7 +12,7 @@ const InstagramIcon = ({ size = 24 }: { size?: number }) => (
 );
 
 export const metadata: Metadata = {
-  title: "Nainital Retreat | Boutique Hotel",
+  title: "Peak Retreat | Boutique Hotel",
   description: "Experience luxury in the heart of the Himalayas.",
 };
 
@@ -42,7 +42,7 @@ export default function RootLayout({
                 <MessageCircle size={24} />
               </a>
             </div>
-            <p className="text-sm">© 2026 Nainital Retreat. All rights reserved.</p>
+            <p className="text-sm">© 2026 Peak Retreat. All rights reserved.</p>
           </div>
         </footer>
       </body>

@@ -14,7 +14,7 @@ export default function Navbar() {
           <div className="flex items-center space-x-2">
             <MountainSnow className="h-8 w-8 text-gold" />
             <Link href="/" className="font-bold text-xl tracking-wider text-sand">
-              NAINITAL <span className="text-gold font-light">RETREAT</span>
+              PEAK <span className="text-gold font-light">RETREAT</span>
             </Link>
           </div>
           

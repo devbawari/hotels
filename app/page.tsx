@@ -197,7 +197,7 @@ export default function Home() {
                 </div>
                 <div className="flex items-center text-forest">
                   <span className="text-gold mr-4 text-xl">✉️</span>
-                  <a href="mailto:hello@nainitalretreat.com" className="hover:text-gold transition-colors">hello@nainitalretreat.com</a>
+                  <a href="mailto:hello@peakretreat.com" className="hover:text-gold transition-colors">hello@peakretreat.com</a>
                 </div>
               </div>
 
